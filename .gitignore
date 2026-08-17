@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+release/
+.vite/
+build/
+
+# ...but recovered-source/dist IS the recovered source, not build output
+!recovered-source/dist/
+!recovered-source/dist/**
+
+# Installers / binaries (too large for git)
+*.exe
+*.msi
+*.dmg
+*.AppImage
+*.blockmap
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

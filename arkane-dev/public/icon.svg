@@ -1,0 +1,18 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="128" cy="128" r="120" fill="#2c3e50" stroke="#34495e" stroke-width="4"/>
+  
+  <!-- Letter A -->
+  <path d="M128 32 L192 224 L176 224 L160 192 L96 192 L80 224 L64 224 L128 32 Z" fill="white"/>
+  
+  <!-- Inner detail of A -->
+  <path d="M104 176 L152 176 L128 80 L104 176 Z" fill="#2c3e50"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="128" cy="144" r="8" fill="#3498db"/>
+  <circle cx="112" cy="128" r="4" fill="#3498db"/>
+  <circle cx="144" cy="128" r="4" fill="#3498db"/>
+  
+  <!-- Outer ring -->
+  <circle cx="128" cy="128" r="110" fill="none" stroke="#3498db" stroke-width="2" opacity="0.3"/>
+</svg> 

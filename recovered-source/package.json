@@ -1,0 +1,17 @@
+{
+  "name": "arkane",
+  "description": "Arkane is a tool for calculating the recovery of aluminium from scrap",
+  "author": "Indal Singh",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "main": "electron/main.js",
+  "dependencies": {
+    "express": "^5.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.3",
+    "react-toastify": "^11.0.5",
+    "xlsx": "^0.18.5"
+  }
+}

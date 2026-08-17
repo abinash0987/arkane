@@ -1,0 +1,15 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="#2c3e50" stroke="#34495e" stroke-width="2"/>
+  
+  <!-- Letter A -->
+  <path d="M32 8 L48 56 L44 56 L40 48 L24 48 L20 56 L16 56 L32 8 Z" fill="white"/>
+  
+  <!-- Inner detail of A -->
+  <path d="M26 44 L38 44 L32 20 L26 44 Z" fill="#2c3e50"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="32" cy="36" r="2" fill="#3498db"/>
+  <circle cx="28" cy="32" r="1" fill="#3498db"/>
+  <circle cx="36" cy="32" r="1" fill="#3498db"/>
+</svg> 
